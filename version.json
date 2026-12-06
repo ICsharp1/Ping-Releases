@@ -1,6 +1,6 @@
 {
-  "versionCode": 189,
-  "versionName": "1.0.189",
+  "versionCode": 190,
+  "versionName": "1.0.190",
   "description": "- Recurring location reminders stop precise location checks once an arrival is queued, including delayed alerts.\n- Another visit becomes eligible after Android reports departure from the outer area (the reminder radius plus 300 metres).\n- Restarting monitoring or receiving duplicate entry events preserves this waiting state without restarting GPS for that reminder.",
-  "downloadUrl": "https://raw.githubusercontent.com/ICsharp1/Ping-Releases/main/app-debug.apk?v=189"
+  "downloadUrl": "https://raw.githubusercontent.com/ICsharp1/Ping-Releases/main/app-debug.apk?v=190"
 }
